@@ -1,5 +1,5 @@
 # Created with YamlCreate.ps1 Dumplings Mod
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Servo.Servo.Nightly
 PackageVersion: "1.0"
@@ -8,13 +8,13 @@ Scope: machine
 Protocols:
 - http
 - https
-ProductCode: '{DE3E704F-78C8-4048-8C11-A8A1E302E71F}'
-ReleaseDate: 2026-10-07
+ProductCode: '{3659FC10-F41D-4EC0-8A64-D0AD02558796}'
+ReleaseDate: 2026-12-05
 AppsAndFeaturesEntries:
 - DisplayName: ServoShell
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/servo/servo-nightly-builds/releases/download/2026-10-07/servo-x86_64-windows-msvc.exe
-  InstallerSha256: 1D6BD9FD8B71D2463F6FC14D175869EA8A5CE9D4F3C017FAD206B9A7E6A2DC59
+  InstallerUrl: https://github.com/servo/servo-nightly-builds/releases/download/2026-12-05/servo-x86_64-windows-msvc.exe
+  InstallerSha256: 15E08F8F949D33446641A17E41DC8DC7CAAD811BEEE68668B60B31DD9F01D143
 ManifestType: installer
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
