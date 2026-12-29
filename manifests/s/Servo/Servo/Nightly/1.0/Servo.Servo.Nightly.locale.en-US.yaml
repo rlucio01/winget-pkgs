@@ -19,8 +19,8 @@ Tags:
 - web
 - web-browser
 - webpage
-ReleaseNotes: Nightly build based on servo/servo@de3e61a40427b1a59590440ed4dfc7e125b30180
-ReleaseNotesUrl: https://github.com/servo/servo-nightly-builds/releases/tag/2026-12-05
+ReleaseNotes: Nightly build based on servo/servo@09b3a83587e2b4e839a91bbc884fc61d8de8c5cd
+ReleaseNotesUrl: https://github.com/servo/servo-nightly-builds/releases/tag/2026-12-28
 Documentations:
 - DocumentLabel: Wiki
   DocumentUrl: https://github.com/servo/servo/wiki

@@ -1,0 +1,83 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: SejinChun.Imagine
+PackageVersion: 2.8.4
+InstallerType: nullsoft
+Scope: user
+FileExtensions:
+- ani
+- anm
+- avif
+- bmp
+- bpg
+- cdr
+- clip
+- clp
+- cur
+- dcm
+- dcx
+- dds
+- emf
+- exr
+- flc
+- fli
+- gif
+- hdp
+- hdr
+- heif
+- icl
+- icns
+- ico
+- jbg
+- jp2
+- jpc
+- jpg
+- jxl
+- lbm
+- mac
+- mbm
+- mng
+- pam
+- pbm
+- pcd
+- pcx
+- pdn
+- pfm
+- pgm
+- pic
+- png
+- ppm
+- psd
+- psp
+- qoi
+- ras
+- rla
+- rle
+- sgi
+- spr
+- svg
+- tga
+- tgs
+- tif
+- wbmp
+- webp
+- wmf
+- wpg
+- xbm
+- xcf
+- xpm
+ProductCode: Imagine
+ReleaseDate: 2026-12-26
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/nyam1003/imagine/raw/f6b8d0ff33ca53cbe980955e0a4f2ea3204a8391/Imagine_2.8.4_Unicode_Full.exe
+  InstallerSha256: 13934B30147E3FDBA494342D647DF8B8AF99F293F2DEC89F228AB8E95F145469
+- Architecture: x64
+  InstallerUrl: https://github.com/nyam1003/imagine/raw/f6b8d0ff33ca53cbe980955e0a4f2ea3204a8391/x64/Imagine_2.8.4_x64_Unicode_Full.exe
+  InstallerSha256: B64D0B93152F91E4CBD8B45A5E290134C922A5D73440C28C42B270413DE47BA2
+- Architecture: arm64
+  InstallerUrl: https://github.com/nyam1003/imagine/raw/f6b8d0ff33ca53cbe980955e0a4f2ea3204a8391/arm64/Imagine_2.8.4_arm64_Unicode_Full.exe
+  InstallerSha256: 6DBE494E2CDFB6865FE5B0A2B47B6413963B920EFE52D8E2DCA2CC28CA3B07D6
+ManifestType: installer
+ManifestVersion: 1.28.0
